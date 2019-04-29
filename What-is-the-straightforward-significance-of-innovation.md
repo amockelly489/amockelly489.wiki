@@ -14,6 +14,8 @@ The term originated from the Greek word techne which implies workmanship and spe
 
 •	**[best laptop under 00](https://galido.net/techdeals/category/best-tech-deals/laptops-under-300/)**
 
+![](https://cdn-images-1.medium.com/max/800/1*ka07dWpHwkM21lPqnLDp3g.jpeg)
+
 The "Web of Things" is an ongoing term we presently hear increasingly about, presently and later on. The more profound we plunge into present day innovation terms, the more it appears we endeavor to mix physical and virtual universes together. Shrewd speakers, brilliant homes and even savvy vehicles are the tech wave to ride later on, yet it's solitary the start. The future happening is presently and on the off chance that it hasn't will be here sooner than you may might suspect. 
 Innovation is continually changing and it in some cases feels like an excessive amount of exertion to stay aware of a moving target. Staying aware of innovation increases the value of your business. 
 
